@@ -15,7 +15,7 @@ Every file is filled in — no stubs. Clone, compile, and run immediately.
 
 ```bash
 # Step 1: Generate (or skip — generated_fifo_tb/ is already included)
-python3 ../../gen.py config/fifo_tb.yaml
+../../yaml2uvm config/fifo_tb.yaml
 
 # Step 2: Compile
 cd generated_fifo_tb/sim
