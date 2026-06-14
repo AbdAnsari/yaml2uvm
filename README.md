@@ -28,7 +28,7 @@ The `yaml2uvm` engine is distributed as a single, compiled machine binary.
 pip install pyyaml
 
 # 2. Generate a TB from config
-./yaml2uvm config/dut_tb.yaml
+./yaml2uvm dut_tb.yaml
 
 # 3. Go straight to writing stimulus
 cd generated_dut_tb/sim
